@@ -1,0 +1,7 @@
+import numpy as np
+
+def ones(n: int) -> np.ndarray:
+    """Return a length-n float vector of ones without calling np.ones."""
+    res :float = [1.0 for _ in range(n)]
+    return res
+
