@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:17:00.091Z",
+  "generated_at": "2026-12-08T05:48:34.844Z",
   "items": {
     "problem:116": {
       "kind": "problem",
@@ -376,6 +376,19 @@
       "path": "math/0104-training-error-test-error-and-the-bayes-rate",
       "first_solved_at": "2026-12-08T05:16:58.774Z",
       "last_pushed_at": "2026-12-08T05:16:58.774Z"
+    },
+    "problem:275": {
+      "kind": "problem",
+      "id": "275",
+      "title": "Implement Stratified Train-Test Split",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/275",
+      "path": "problems/0275-implement-stratified-train-test-split",
+      "first_solved_at": "2026-12-08T05:48:32.696Z",
+      "last_pushed_at": "2026-12-08T05:48:32.696Z",
+      "language": "python",
+      "lines": 44
     }
   }
 }
