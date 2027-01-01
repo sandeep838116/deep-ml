@@ -8,27 +8,11 @@ def compute_norm(arr: np.ndarray, norm_type: str) -> float:
     if arr.size == 0:
         return 0.0
 
-    flat = arr.ravel()
-
     if norm_type == "l1":
-        total = 0.0
-        for x in flat:
-            total += abs(x)
-        return float(total)
-
+        return float(np.sum(np.abs(arr)))
     elif norm_type in ("l2", "frobenius"):
-        total = 0.0
-        for x in flat:
-            total += x * x
-        return float(np.sqrt(total))
-
+        return float(np.sqrt(np.sum(arr ** 2)))
     elif norm_type == "linf":
-        max_val = 0.0
-        for x in flat:
-            ax = abs(x)
-            if ax > max_val:
-                max_val = ax
-        return float(max_val)
-
+        return float(np.max(np.abs(arr)))
     else:
         raise ValueError(f"Unknown norm_type: {norm_type}")
